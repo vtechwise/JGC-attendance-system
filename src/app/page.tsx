@@ -156,7 +156,7 @@ export default function AttendanceSystem() {
     <div className="min-h-screen bg-gray-50 py-8">
       <div className="max-w-4xl mx-auto px-4">
         <div className="bg-white rounded-lg shadow-lg p-6">
-          <div className="flex items-center justify-between mb-6">
+          <div className="flex flex-col md:flex-row md:items-center justify-between mb-6">
             <h1 className="md:text-3xl text-2xl font-bold text-gray-800">
               Church Attendance System
             </h1>
@@ -174,7 +174,7 @@ export default function AttendanceSystem() {
           <div className="flex space-x-1 bg-gray-100 rounded-lg p-1 mb-6">
             <button
               onClick={() => setView("search")}
-              className={`flex items-center px-4 py-2 rounded-md font-medium transition-colors ${
+              className={`flex items-center text-sm md:text-base cursor-pointer px-2 md:px-4  py-2 rounded-md font-medium transition-colors ${
                 view === "search"
                   ? "bg-white text-blue-600 shadow-sm"
                   : "text-gray-600 hover:text-gray-800"
@@ -185,7 +185,7 @@ export default function AttendanceSystem() {
             </button>
             <button
               onClick={() => setView("register")}
-              className={`flex items-center px-4 py-2 rounded-md font-medium transition-colors ${
+              className={`flex items-center md:px-4 px-2 cursor-pointer text-sm md:text-base py-2 rounded-md font-medium transition-colors ${
                 view === "register"
                   ? "bg-white text-blue-600 shadow-sm"
                   : "text-gray-600 hover:text-gray-800"
@@ -220,7 +220,7 @@ export default function AttendanceSystem() {
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                   placeholder="Search by name, email, or phone number..."
-                  className="block w-full pl-10 pr-3 py-3 border border-gray-300 rounded-lg leading-5 bg-white placeholder-gray-500 focus:outline-none focus:placeholder-gray-400 focus:ring-1 focus:ring-blue-500 focus:border-blue-500 text-lg"
+                  className="block w-full text-black pl-10 pr-3 py-3 border border-gray-300 rounded-lg leading-5 bg-white placeholder-gray-500 focus:outline-none focus:placeholder-gray-400 focus:ring-1 focus:ring-blue-500 focus:border-blue-500 text-lg"
                 />
               </div>
 
@@ -241,7 +241,7 @@ export default function AttendanceSystem() {
                   {searchResults.map((member) => (
                     <div
                       key={member.id}
-                      className="bg-gray-50 rounded-lg p-4 flex items-center justify-between hover:bg-gray-100 transition-colors"
+                      className="bg-gray-50 rounded-lg p-4 gap-y-4 md:gap-y-0 flex md:flex-row flex-col md:items-center justify-between hover:bg-gray-100 transition-colors"
                     >
                       <div className="flex-1">
                         <h4 className="font-semibold text-gray-800">
@@ -272,7 +272,7 @@ export default function AttendanceSystem() {
                       <button
                         onClick={() => markAttendance(member)}
                         disabled={loading}
-                        className="ml-4 bg-green-600 hover:bg-green-700 disabled:opacity-50 text-white font-medium py-2 px-4 rounded-lg flex items-center transition-colors"
+                        className="md:ml-4  bg-green-600 text-center hover:bg-green-700 disabled:opacity-50 text-white font-medium py-2 px-4 rounded-lg flex justify-center items-center transition-colors"
                       >
                         <CheckCircle className="w-4 h-4 mr-2" />
                         Mark Present
