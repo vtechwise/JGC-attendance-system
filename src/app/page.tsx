@@ -21,7 +21,7 @@ interface NewMemberData {
 type ViewType = "search" | "register";
 
 export default function AttendanceSystem() {
-  const [view, setView] = useState<ViewType>("search");
+  const [view, setView] = useState<ViewType>("register");
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [searchResults, setSearchResults] = useState<Member[]>([]);
   const [loading, setLoading] = useState<boolean>(false);
@@ -154,7 +154,7 @@ export default function AttendanceSystem() {
 
   return (
     <div className="min-h-screen bg-gray-50 py-8">
-      <div className="max-w-4xl mx-auto px-4">
+      <div className="max-w-4xl mx-auto px-2 md:px-4">
         <div className="bg-white rounded-lg shadow-lg p-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between mb-6">
             <h1 className="md:text-3xl text-2xl font-bold text-gray-800">
