@@ -247,8 +247,7 @@ export default function AttendanceSystem() {
                         <h4 className="font-semibold text-gray-800">
                           {member.name}
                         </h4>
-                        <p className="text-gray-600 text-sm">{member.email}</p>
-                        <p className="text-gray-600 text-sm">{member.phone}</p>
+                       
                         <div className="flex items-center mt-2 space-x-4">
                           <span
                             className={`px-2 py-1 rounded-full text-xs font-medium ${
