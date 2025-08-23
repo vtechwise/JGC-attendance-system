@@ -56,6 +56,7 @@ export async function POST(req: NextRequest) {
       ok: true,
       data: gasResponse.data,
     });
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
   } catch (error: any) {
     console.error("Search API error:", error);
     return NextResponse.json(

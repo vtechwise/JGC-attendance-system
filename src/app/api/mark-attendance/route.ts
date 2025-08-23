@@ -61,6 +61,7 @@ export async function POST(req: NextRequest) {
       message: gasResponse.message,
       data: gasResponse.data,
     });
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
   } catch (error: any) {
     console.error("Mark attendance API error:", error);
     return NextResponse.json(

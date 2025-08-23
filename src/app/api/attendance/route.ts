@@ -61,6 +61,7 @@ export async function POST(req: NextRequest) {
       ok: true,
       result: gasResponse,
     });
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
   } catch (err: any) {
     console.error("API route error:", err);
     return NextResponse.json(
